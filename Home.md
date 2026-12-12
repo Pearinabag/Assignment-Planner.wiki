@@ -1,16 +1,66 @@
-Welcome to the Assignment-Planner wiki!
-<html>
-<body>
-<!--StartFragment--><h1><span>📚 Assignment Planner — Project Wiki</span></h1><h2><span>1. Project Overview</span></h2><p><strong><span>Project:</span></strong><span> Assignment Planner</span><br><strong><span>Repository:</span></strong><span> Pearinabag/Assignment-Planner</span><br><strong><span>Live Website:</span></strong><span> </span><a href="https://pearinabag.github.io/Assignment-Planner/"><span>https://pearinabag.github.io/Assignment-Planner/</span></a><br><strong><span>Status:</span></strong><span> Active development</span></p><h2><span>2. Project Structure</span></h2>
-File | Purpose
--- | --
-index.html | Main website structure and interface
-style.css | Website styling and responsive design
-planner.js | Main application functionality
-icon.svg | Logo for Google Chrome and desktop computers
-icon.png | Logo for iOS home-screen shortcuts
-README.md | Project documentation
+## 2. Project Structure
 
-<p><span>Remember that changing one icon does not automatically change the other.</span></p><p><span>Both files should be updated separately whenever the application logo is redesigned.</span></p><div><hr></div><p><strong><span>Documentation note:</span></strong><span> The SVG and PNG are separate assets and must both be maintained throughout development.</span></p><!--EndFragment-->
-</body>
-</html>
+The project contains the following files:
+
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>Main website structure and interface</td>
+</tr>
+<tr>
+<td><code>style.css</code></td>
+<td>Website styling and responsive design</td>
+</tr>
+<tr>
+<td><code>planner.js</code></td>
+<td>Main application functionality</td>
+</tr>
+<tr>
+<td><code>icon.svg</code></td>
+<td>Logo for Google Chrome and desktop computers</td>
+</tr>
+<tr>
+<td><code>icon.png</code></td>
+<td>Logo for iOS home-screen shortcuts</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>Project documentation</td>
+</tr>
+</tbody>
+</table>
+
+### Logo System
+
+The project uses two different logo formats for different purposes.
+
+**SVG — `icon.svg`**
+- Used as the browser favicon.
+- Designed for Google Chrome and computers.
+- Scales without losing image quality.
+
+**PNG — `icon.png`**
+- Used for the iOS home-screen icon.
+- Referenced through the `apple-touch-icon` HTML property.
+- Recommended dimensions: 180 × 180 pixels.
+
+### HTML Logo References
+
+The HTML should contain:
+
+```html
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+```
+
+**Important:** Both files must remain in the repository root alongside `index.html`.
+
+Do not remove either icon. They serve different purposes.
